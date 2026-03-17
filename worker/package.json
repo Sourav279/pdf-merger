@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "bullmq": "^5.71.0",
+    "dotenv": "^17.3.1",
+    "ioredis": "^5.10.0",
+    "pdf-lib": "^1.17.1",
+    "winston": "^3.19.0"
+  }
+}
